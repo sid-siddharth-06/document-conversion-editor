@@ -39,3 +39,10 @@ Desktop.ini
 *.njsproj
 *.sln
 *.sw?
+
+# Monorepo, Caches & Generated Test Artifacts
+.turbo/
+*.tsbuildinfo
+test-artifacts/
+.*-test-artifacts/
+.storage/

@@ -1,0 +1,27 @@
+{
+  "name": "document-conversion-editor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Commercial document conversion and editing platform",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "test:poc": "pnpm --filter @dce/worker test:poc",
+    "test:phase2": "pnpm --filter @dce/worker test:phase2",
+    "test:phase3": "pnpm --filter @dce/worker test:phase3",
+    "test:phase4": "pnpm --filter @dce/worker test:phase4",
+    "test:phase5:step1": "pnpm --filter @dce/worker test:phase5:step1",
+    "test:phase5:step2": "pnpm --filter @dce/worker test:phase5:step2",
+    "test:phase5:step3": "pnpm --filter @dce/worker test:phase5:step3"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.4",
+    "typescript": "^5.7.3"
+  },
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

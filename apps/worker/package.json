@@ -1,0 +1,48 @@
+{
+  "name": "@dce/worker",
+  "version": "0.1.0",
+  "description": "Background conversion worker and PoC test harness for Document Conversion Editor",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test:poc": "tsx src/poc/run-pocs.ts",
+    "test:phase2": "tsx src/test-phase2.ts",
+    "test:phase3": "tsx src/test-phase3.ts",
+    "test:phase4": "tsx src/test-phase4.ts",
+    "test:phase5:step1": "tsx src/test-phase5-step1.ts",
+    "test:phase5:step2": "tsx src/test-phase5-step2.ts",
+    "test:phase5:step3": "tsx src/test-phase5-step3.ts",
+    "lint": "echo \"@dce/worker: no linter configured yet\""
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1149.0",
+    "@aws-sdk/s3-request-presigner": "^3.1149.0",
+    "@dce/conversion": "workspace:*",
+    "@dce/shared": "workspace:*",
+    "@dce/storage": "workspace:*",
+    "@tiptap/core": "^2.11.5",
+    "@tiptap/extension-table": "^2.11.5",
+    "@tiptap/extension-table-cell": "^2.11.5",
+    "@tiptap/extension-table-header": "^2.11.5",
+    "@tiptap/extension-table-row": "^2.11.5",
+    "@tiptap/starter-kit": "^2.11.5",
+    "bullmq": "^6.3.12",
+    "docx": "^9.2.1",
+    "exceljs": "^4.4.0",
+    "ioredis": "^6.0.0",
+    "jszip": "^3.10.2",
+    "mammoth": "^1.9.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "pptxgenjs": "^3.12.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^22.13.1",
+    "jsdom": "^30.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
